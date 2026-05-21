@@ -2,7 +2,4 @@ transactions_data.csv
 fraud_labels.csv
 train_fraud_labels.json
 Financial_Transaction_Analytics.pbix
-*.pbix
-__pycache__/
-*.pyc
-.DS_Store
+cards_data.csv
