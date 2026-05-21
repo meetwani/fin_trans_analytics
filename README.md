@@ -50,3 +50,20 @@ Advanced SQL Analytics on **1M+ real-world financial transactions** to uncover i
 | DATE Functions | MoM trends, cohort analysis |
 
 ## 📁 Project Structure
+
+📁 fin_trans_analytics
+├── 📁 sql/
+│   ├── 01_customer_behaviour.sql
+│   ├── 02_growth_trends.sql
+│   ├── 03_cohort_retention.sql
+│   └── 04_fraud_detection.sql
+├── convert.py
+├── convert_mcc.py
+├── mcc_codes.csv
+└── users_data.csv
+
+## 💡 Key Insights
+- **Money Transfer & Grocery** are top revenue-generating merchant categories
+- **Fraud Rate: 0.15%** across 1M+ transactions
+- **Equal gender distribution** (50/50) across all transaction types
+- High-risk accounts identified through frequency and amount anomaly detection
